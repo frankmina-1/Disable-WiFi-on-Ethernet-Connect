@@ -4,7 +4,7 @@ The above powershell command will start the Wired-AutoConfig service in windows,
 Event ID 15501 — The network adapter has been connected.
 Event ID 15500 — The network adapter has been unplugged.
 
-The Scheduled tasks must then be imported into the task scheduler, and configured to be ran with an account that has either Administrator priviledges, or 
-Network Configurator priviledges. 
+The Scheduled tasks must then be imported into the task scheduler, and configured to be ran with an account that has either Administrator privileges, or 
+Network Configurator privileges. 
 
 The enable and disable scripts must be stored "C:\Wifi Scripts\"
